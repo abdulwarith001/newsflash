@@ -1,0 +1,11 @@
+{
+  "name": "Newsflash Nigeria",
+  "short_name": "Newsflash",
+  "description": "Live geo-mapped Nigerian breaking news, TV, radio, and election intelligence across 36 states, FCT, and 774 LGAs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F8FA",
+  "theme_color": "#047857",
+  "orientation": "portrait-primary",
+  "icons": []
+}
